@@ -1,0 +1,10 @@
+requests==2.33.1
+beautifulsoup4==4.12.2
+lxml==4.9.3
+langdetect==1.0.9
+mistralai==1.2.5
+pymongo==4.16.0
+python-dotenv==1.1.1
+recipe-scrapers==14.52.0
+streamlit==1.29.0
+pandas
